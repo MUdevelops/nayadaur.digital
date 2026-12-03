@@ -1,0 +1,21 @@
+{
+ "services": [
+  {"id":1,"name":"Business Establishment & Legal Coordination","detail":"Help planning your market entry and coordinating the legal steps with qualified professionals, based on your eligibility and the regulations that apply to your business."},
+  {"id":2,"name":"Property Sourcing & Office Infrastructure","detail":"Sourcing and shortlisting office properties that match your requirements, with site visits and coordination of lease or purchase paperwork. Availability and terms depend on the market and your approval."},
+  {"id":3,"name":"Office Construction & Development","detail":"Fit-out and build coordination for your workspace: planning, contractors and progress oversight, within a scope and budget you approve."},
+  {"id":4,"name":"Technology & Equipment Setup","detail":"Procurement and setup of computers, networking, power backup and software tools, so your team starts in a ready working environment."},
+  {"id":5,"name":"Company Registration & Tax Coordination","detail":"Coordination of registration and tax-related filings with the relevant authorities and advisers. Timelines depend on the authorities, your documents and eligibility. We do not promise fixed durations."},
+  {"id":6,"name":"Professional Recruitment & HR Management","detail":"Sourcing, screening and onboarding candidates for the roles you define, plus HR administration and policies for your local team."},
+  {"id":7,"name":"Team & Department Management","detail":"Day-to-day supervision of teams and departments against the targets and reporting lines you set."},
+  {"id":8,"name":"Daily Business Operations","detail":"Running routine operations such as admin, vendor coordination and reporting, so your leadership gets regular updates without being on site."},
+  {"id":9,"name":"Long-Term Operational Management","detail":"Ongoing management support for a contract term we define together, with scope, duration and review points agreed in writing."}
+ ],
+ "faq": [
+  ["Who is this service for?","International companies that want a business presence in Pakistan and need a local partner for setup and day-to-day operations. We start with a consultation to see whether it is a fit."],
+  ["Does my company still own its business and revenue?","Yes. Your company keeps its ownership, assets and business revenue. We provide the local execution and management services described in a formal contract."],
+  ["How long will company registration take?","We cannot give a fixed number of days. Timelines depend on the authorities, the structure you choose, your documents and your eligibility. We explain the steps and give an honest estimate after due diligence."],
+  ["Can you guarantee a property or an approval?","No. Property availability depends on the market and the owner, and approvals such as registrations or trademarks are decided by the relevant authorities. We coordinate and manage the process but cannot guarantee outcomes."],
+  ["How long does management last?","For the term written in your agreement. Scope, duration, review points and how either side can end or change the arrangement are agreed in writing, not assumed."],
+  ["How do we begin?","Book a consultation. We discuss your goals, check feasibility, define the scope and, if you decide to go ahead, put everything into a formal agreement before any work starts."]
+ ]
+}

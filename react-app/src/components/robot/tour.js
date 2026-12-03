@@ -120,7 +120,7 @@ export const STEPS = [
   {
     id: 'packages', route: '/', selector: '#packages', pose: 'price',
     title: 'Packages',
-    text: 'Shuruaat 1500, Pehchan 2000, Taraqqi 5000 aur Kamyabi 10000 rupay se shuru hote hain. Aakhri qeemat hamesha likhi hui quote mein hoti hai. Ad budget aur domain fees alag hain.',
+    text: 'Shuruaat, Pehchan, Taraqqi aur Kamyabi: apni zaroorat ke qareeb package chunein. Qeemat project ke hisaab se hoti hai aur hamesha likhi hui quote mein batayi jati hai. Ad budget aur domain fees alag hain.',
   },
   {
     id: 'future', route: '/services/future-services/', selector: '#all', pose: 'idea',

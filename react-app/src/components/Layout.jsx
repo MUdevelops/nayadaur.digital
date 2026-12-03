@@ -1,4 +1,5 @@
 import Splash from './Splash.jsx'
+import ExpansionOffer from './ExpansionOffer.jsx'
 import Sprite from './Sprite.jsx'
 import Header from './Header.jsx'
 import Footer from './Footer.jsx'
@@ -21,6 +22,7 @@ export default function Layout({ children }) {
       <ToTop />
       <WhatsAppFloat />
       <RobotLoader />
+      <ExpansionOffer />
       <Particles />
     </>
   )

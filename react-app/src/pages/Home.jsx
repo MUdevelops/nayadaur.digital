@@ -285,7 +285,7 @@ export default function Home() {
           <div className="sec-head sec-head--c rv">
             <span className="eyebrow">Packages</span>
             <h2 id="packages-t">Packages that fit your stage</h2>
-            <p>Starting prices are shown below. Every project still gets a written quote that lists what is and is not included.</p>
+            <p>Choose the package closest to your stage. Every project gets a written quote that lists what is and is not included.</p>
           </div>
           <div className="grid grid--4">
             <article className="pkg rv" style={{ "--i": "0" }}>
@@ -308,7 +308,6 @@ export default function Home() {
                   <span>3 Canva designs</span>
                 </li>
               </ul>
-              <p className="price ur" lang="ur" dir="rtl">1500 روپے</p>
               <a className="btn btn--line btn--sm" href="https://wa.me/923219211464?text=Assalam%20o%20Alaikum%20NayaDaur%20Digital%21%20Mujhe%20Shuruaat%20%28Starter%29%20package%20ke%20baare%20mein%20baat%20karni%20hai.%20Meherbani%20kar%20ke%20rabta%20karein." target="_blank" rel="noopener">Ask about this package</a>
             </article>
             <article className="pkg rv" style={{ "--i": "1" }}>
@@ -331,7 +330,6 @@ export default function Home() {
                   <span>Social media templates</span>
                 </li>
               </ul>
-              <p className="price ur" lang="ur" dir="rtl">2000 روپے</p>
               <a className="btn btn--line btn--sm" href="https://wa.me/923219211464?text=Assalam%20o%20Alaikum%20NayaDaur%20Digital%21%20Mujhe%20Pehchan%20%28Identity%29%20package%20ke%20baare%20mein%20baat%20karni%20hai.%20Meherbani%20kar%20ke%20rabta%20karein." target="_blank" rel="noopener">Ask about this package</a>
             </article>
             <article className="pkg pkg--pop rv" style={{ "--i": "2" }}>
@@ -355,7 +353,6 @@ export default function Home() {
                   <span>Local search basics</span>
                 </li>
               </ul>
-              <p className="price ur" lang="ur" dir="rtl">5000 روپے</p>
               <a className="btn btn--line btn--sm" href="https://wa.me/923219211464?text=Assalam%20o%20Alaikum%20NayaDaur%20Digital%21%20Mujhe%20Taraqqi%20%28Growth%29%20package%20ke%20baare%20mein%20baat%20karni%20hai.%20Meherbani%20kar%20ke%20rabta%20karein." target="_blank" rel="noopener">Ask about this package</a>
             </article>
             <article className="pkg rv" style={{ "--i": "3" }}>
@@ -382,7 +379,6 @@ export default function Home() {
                   <span>Monthly support</span>
                 </li>
               </ul>
-              <p className="price ur" lang="ur" dir="rtl">10000 روپے</p>
               <a className="btn btn--line btn--sm" href="https://wa.me/923219211464?text=Assalam%20o%20Alaikum%20NayaDaur%20Digital%21%20Mujhe%20Kamyabi%20%28Complete%29%20package%20ke%20baare%20mein%20baat%20karni%20hai.%20Meherbani%20kar%20ke%20rabta%20karein." target="_blank" rel="noopener">Ask about this package</a>
             </article>
           </div>

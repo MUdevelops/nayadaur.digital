@@ -10,7 +10,7 @@ export default function Pricing() {
           <p className="phero__ur rv" lang="ur" dir="rtl" style={{ "--i": "1" }}>
             <span>ہر پروجیکٹ کا تحریری کوٹ بنتا ہے۔ کام شروع ہونے سے پہلے دائرہ کار لکھ کر دیا جاتا ہے۔</span>
             <span>قیمت بھی پہلے ہی طے اور تحریری ہوتی ہے۔ عموماً پہلے ایڈوانس اور باقی رقم ڈیلیوری پر۔</span>
-            <span>اشتہاری بجٹ اور ڈومین کی فیس الگ ادا ہوتی ہے۔ پیکجز کی قیمتیں نیچے دیکھیں۔</span>
+            <span>اشتہاری بجٹ اور ڈومین کی فیس الگ ادا ہوتی ہے۔ پیکجز کی تفصیل نیچے دیکھیں۔</span>
           </p>
           <figure className="phero__img rv" style={{ "--i": "2" }}>
             <img src="/assets/images/pricing-640.webp?v=4" srcSet="/assets/images/pricing-640.webp?v=4 640w, /assets/images/pricing-1200.webp?v=4 1200w" sizes="(max-width:899px) 92vw,520px" width="1200" height="805" alt="Stack of boxes illustrating package pricing" decoding="async" />
@@ -44,7 +44,6 @@ export default function Pricing() {
                   <span>3 Canva designs</span>
                 </li>
               </ul>
-              <p className="price ur" lang="ur" dir="rtl">1500 روپے</p>
               <a className="btn btn--line btn--sm" href="https://wa.me/923219211464?text=Assalam%20o%20Alaikum%20NayaDaur%20Digital!%20Mujhe%20Shuruaat%20(Starter)%20package%20ke%20baare%20mein%20baat%20karni%20hai.%20Meherbani%20kar%20ke%20rabta%20karein." target="_blank" rel="noopener">Ask about this package</a>
             </article>
             <article className="pkg rv" style={{ "--i": "1" }}>
@@ -67,7 +66,6 @@ export default function Pricing() {
                   <span>Social media templates</span>
                 </li>
               </ul>
-              <p className="price ur" lang="ur" dir="rtl">2000 روپے</p>
               <a className="btn btn--line btn--sm" href="https://wa.me/923219211464?text=Assalam%20o%20Alaikum%20NayaDaur%20Digital!%20Mujhe%20Pehchan%20(Identity)%20package%20ke%20baare%20mein%20baat%20karni%20hai.%20Meherbani%20kar%20ke%20rabta%20karein." target="_blank" rel="noopener">Ask about this package</a>
             </article>
             <article className="pkg pkg--pop rv" style={{ "--i": "2" }}>
@@ -91,7 +89,6 @@ export default function Pricing() {
                   <span>Local search basics</span>
                 </li>
               </ul>
-              <p className="price ur" lang="ur" dir="rtl">5000 روپے</p>
               <a className="btn btn--line btn--sm" href="https://wa.me/923219211464?text=Assalam%20o%20Alaikum%20NayaDaur%20Digital!%20Mujhe%20Taraqqi%20(Growth)%20package%20ke%20baare%20mein%20baat%20karni%20hai.%20Meherbani%20kar%20ke%20rabta%20karein." target="_blank" rel="noopener">Ask about this package</a>
             </article>
             <article className="pkg rv" style={{ "--i": "3" }}>
@@ -118,7 +115,6 @@ export default function Pricing() {
                   <span>Monthly support</span>
                 </li>
               </ul>
-              <p className="price ur" lang="ur" dir="rtl">10000 روپے</p>
               <a className="btn btn--line btn--sm" href="https://wa.me/923219211464?text=Assalam%20o%20Alaikum%20NayaDaur%20Digital!%20Mujhe%20Kamyabi%20(Complete)%20package%20ke%20baare%20mein%20baat%20karni%20hai.%20Meherbani%20kar%20ke%20rabta%20karein." target="_blank" rel="noopener">Ask about this package</a>
             </article>
           </div>
@@ -198,7 +194,7 @@ export default function Pricing() {
           <div className="faq">
             <details>
               <summary>Do you publish fixed prices?</summary>
-              <p>Package prices are shown on this page in rupees. The final amount depends on scope and is confirmed in a written quote before you pay anything.</p>
+              <p>We do not list fixed prices because every project differs. Message us for a quote. The amount depends on scope and is confirmed in writing before you pay anything.</p>
             </details>
             <details>
               <summary>How does payment work?</summary>

@@ -8,6 +8,7 @@ import './styles/legal.css'
 import './styles/future.css'
 import './styles/studio.css'
 import './styles/polish.css'
+import './styles/expansion.css'
 
 const root = document.getElementById('root')
 const app = (
