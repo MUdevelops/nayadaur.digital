@@ -86,3 +86,10 @@ PAGE | TITLE | DESCRIPTION
 /terms/
   Terms of Use | NayaDaur Digital
   Terms for using the NayaDaur Digital website, with a summary of how projects, quotes, payments and revisions are handled.
+
+
+UPDATE 2026-12-04 - Founder photo, meta keywords, sitemap
+- About page: CEO & Founder photo replaced with the new professional blue-lit headshot (assets/images/founder-umar-480/960.webp, 4:5 framed portrait). founder.js bumped to v=3 so browsers fetch the new image. Person schema now includes image, url, knowsAbout and Okara address.
+- Added a <meta name="keywords"> tag to every page (31 pages + 404). Source: react-app/src/data/seo.json ("keywords" field, rendered by src/seo.js). Prerendered HTML in the repo root was patched to match, so no rebuild is needed to deploy.
+- sitemap.xml: lastmod set to 2026-12-04 for all 31 URLs, changefreq and priority added, founder image added to /about/ (image sitemap). Same file in react-app/public/.
+- After uploading: Google Search Console > Sitemaps > resubmit https://nayadaur.digital/sitemap.xml, then URL Inspection > Request Indexing for / and /about/.

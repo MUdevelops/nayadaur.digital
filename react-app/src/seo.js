@@ -19,6 +19,7 @@ export function buildTags(e) {
   const meta = (key, content, attr = 'name') => tags.push({ tag: 'meta', attrs: { [attr]: key, content } })
 
   meta('description', e.description)
+  if (e.keywords) meta('keywords', e.keywords)
   if (e.robots) meta('robots', e.robots)
   if (url) tags.push({ tag: 'link', attrs: { rel: 'canonical', href: url } })
   meta('og:type', e.ogType || 'website', 'property')

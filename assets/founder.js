@@ -3,15 +3,15 @@
    Removed automatically when the visitor navigates to any other page. */
 (function () {
   'use strict';
-  var PHOTO_480 = '/assets/images/founder-umar-480.webp?v=2';
-  var PHOTO_960 = '/assets/images/founder-umar-960.webp?v=2';
+  var PHOTO_480 = '/assets/images/founder-umar-480.webp?v=3';
+  var PHOTO_960 = '/assets/images/founder-umar-960.webp?v=3';
 
   var css = '' +
   '.fnd{position:relative;background:var(--cream,#F8F5EC);padding:clamp(36px,5vw,56px) 0;overflow:hidden;border-block:1px solid rgba(11,25,44,.06)}' +
   '.fnd__grid{display:grid;gap:clamp(28px,5vw,64px);align-items:center}' +
   '.fnd__photo{position:relative;margin:0 auto;width:min(80%,340px)}' +
   '.fnd__photo:before{content:"";position:absolute;inset:8% -10% -6% -10%;background:radial-gradient(closest-side,rgba(56,189,248,.28),rgba(56,189,248,0) 72%);z-index:0}' +
-  '.fnd__photo img{position:relative;z-index:1;display:block;width:100%;height:auto;filter:drop-shadow(0 22px 30px rgba(11,25,44,.22))}' +
+  '.fnd__photo img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:20px;border:1px solid rgba(56,189,248,.35);box-shadow:0 24px 44px rgba(11,25,44,.28)}' +
   '.fnd__role{display:inline-block;margin:0 0 12px;padding:6px 14px;border-radius:999px;background:var(--g,#0B192C);color:#fff;font:600 .82rem/1.2 var(--font,inherit);letter-spacing:.04em}' +
   '.fnd__body h2{margin:0 0 6px}' +
   '.fnd__title{margin:0 0 18px;color:#0A5E8C;font:600 1.02rem/1.4 var(--font-h,inherit)}' +
@@ -27,7 +27,7 @@
     sec.id = 'founder';
     sec.setAttribute('aria-labelledby', 'fnd-t');
     sec.innerHTML = '<div class="container"><div class="fnd__grid">' +
-      '<figure class="fnd__photo"><img src="' + PHOTO_960 + '" srcset="' + PHOTO_480 + ' 480w, ' + PHOTO_960 + ' 960w" sizes="(max-width:899px) 70vw,350px" width="960" height="1424" alt="Muhammad Umar Jamal, CEO and Founder of NayaDaur Digital" loading="lazy" decoding="async"></figure>' +
+      '<figure class="fnd__photo"><img src="' + PHOTO_960 + '" srcset="' + PHOTO_480 + ' 480w, ' + PHOTO_960 + ' 960w" sizes="(max-width:899px) 70vw,350px" width="960" height="1200" alt="Professional portrait of Muhammad Umar Jamal, CEO and Founder of NayaDaur Digital, Okara, Pakistan" loading="lazy" decoding="async"></figure>' +
       '<div class="fnd__body">' +
       '<span class="fnd__role">CEO &amp; Founder</span>' +
       '<h2 id="fnd-t">Muhammad Umar Jamal</h2>' +
@@ -50,7 +50,9 @@
     s.type = 'application/ld+json'; s.id = 'fnd-ld';
     s.textContent = JSON.stringify({
       '@context': 'https://schema.org', '@type': 'Person',
-      name: 'Muhammad Umar Jamal', jobTitle: 'CEO & Founder',
+      name: 'Muhammad Umar Jamal', jobTitle: 'CEO & Founder', url: 'https://nayadaur.digital/about/', image: 'https://nayadaur.digital/assets/images/founder-umar-960.webp',
+      knowsAbout: ['Web development', 'AI applications', 'Digital marketing', 'Software development', 'Branding'],
+      address: { '@type': 'PostalAddress', addressLocality: 'Okara', addressRegion: 'Punjab', addressCountry: 'PK' },
       worksFor: { '@type': 'Organization', name: 'NayaDaur Digital', url: 'https://nayadaur.digital/' },
       sameAs: ['https://github.com/MUdevelops', 'https://www.youtube.com/@MUdevelops', 'https://m-umar-jamal.netlify.app/']
     });

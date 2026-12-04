@@ -2,6 +2,7 @@
   "/404/": {
     "title": "Page Not Found | NayaDaur Digital",
     "description": "The page you are looking for could not be found. Visit the NayaDaur Digital homepage or message us on WhatsApp.",
+    "keywords": "NayaDaur Digital, page not found, NayaDaur Digital homepage, digital agency Okara",
     "robots": "noindex, follow",
     "ogUrl": "/404/",
     "jsonLd": {
@@ -57,6 +58,7 @@
   "/about/": {
     "title": "About NayaDaur Digital | Okara-Based Digital Agency",
     "description": "Meet NayaDaur Digital, an Okara-based agency helping small businesses across Pakistan with branding, websites, Google visibility, ads and software.",
+    "keywords": "about NayaDaur Digital, digital agency Okara, Okara digital agency, Okara web development company, Muhammad Umar Jamal, Muhammad Umar Jamal CEO, NayaDaur Digital founder, CEO and founder NayaDaur Digital, MUdevelops, AI application engineer Pakistan, software developer Okara, web development company Pakistan, branding agency Pakistan, small business digital partner, Digital Soch Behter Karobar, Pakistani digital agency team",
     "canonical": "/about/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -129,6 +131,7 @@
   "/blog/does-small-business-need-website-or-just-social-media/": {
     "title": "Website or Social Media for Your Small Business? | NayaDaur",
     "description": "Does a small business in Pakistan need a website, or are Facebook and Instagram enough? A practical guide to choosing based on how your customers find you.",
+    "keywords": "does a small business need a website, website or social media, website vs Facebook page, small business website Pakistan, Facebook vs website for business, Instagram vs website, online presence Pakistan, small business online Pakistan, business website benefits, digital marketing for small business, NayaDaur Digital blog",
     "canonical": "/blog/does-small-business-need-website-or-just-social-media/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogType": "article",
@@ -272,6 +275,7 @@
   "/blog/how-to-get-your-business-on-google-maps-in-pakistan/": {
     "title": "Get Your Business on Google Maps in Pakistan | NayaDaur",
     "description": "A step-by-step guide to creating a Google Business Profile in Pakistan: what to prepare, how verification works, common mistakes and genuine reviews.",
+    "keywords": "how to add business on Google Maps Pakistan, Google Business Profile Pakistan, Google My Business verification Pakistan, Google Maps business listing, get verified on Google Maps, Google reviews Pakistan, local SEO Pakistan, Google Maps Okara, business listing guide Pakistan, NayaDaur Digital blog",
     "canonical": "/blog/how-to-get-your-business-on-google-maps-in-pakistan/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogType": "article",
@@ -423,6 +427,7 @@
   "/blog/": {
     "title": "Guides for Small Businesses in Pakistan | NayaDaur Digital",
     "description": "Practical guides on Google Maps, websites, social media and trademark protection for small businesses in Pakistan, written by the NayaDaur Digital team in Okara.",
+    "keywords": "digital marketing blog Pakistan, small business tips Pakistan, Google Maps guide Pakistan, website vs social media, hiring a website developer Pakistan, trademark registration guide Pakistan, business growth Pakistan, digital marketing guides Okara, NayaDaur Digital blog",
     "canonical": "/blog/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -495,6 +500,7 @@
   "/blog/what-to-prepare-before-hiring-website-developer-pakistan/": {
     "title": "Before You Hire a Website Developer in Pakistan | NayaDaur",
     "description": "A checklist for business owners hiring a website developer in Pakistan: goals, content, domain ownership, scope, payment terms and questions to ask first.",
+    "keywords": "hire website developer Pakistan, website developer checklist, hiring web developer Pakistan, website project scope, domain ownership, website payment terms, questions to ask web developer, how to choose web developer Pakistan, web development contract Pakistan, website development Okara, NayaDaur Digital blog",
     "canonical": "/blog/what-to-prepare-before-hiring-website-developer-pakistan/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogType": "article",
@@ -638,6 +644,7 @@
   "/contact/": {
     "title": "Contact NayaDaur Digital | WhatsApp, Phone & Email",
     "description": "Contact NayaDaur Digital by WhatsApp, phone or email. Build your enquiry message and send it in one tap. Serving Okara and clients across Pakistan.",
+    "keywords": "contact NayaDaur Digital, NayaDaur Digital WhatsApp, NayaDaur Digital phone, NayaDaur Digital email, digital agency Okara contact, hire web developer Okara, hire digital agency Pakistan, get a quote website Pakistan, WhatsApp business enquiry, call 03219211464, free consultation Pakistan, Okara Punjab Pakistan",
     "canonical": "/contact/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -710,14 +717,10 @@
   "/": {
     "title": "Website Development Okara & Pakistan + Free Hosting | NayaDaur Digital",
     "description": "Website development, logo design, Google Ads and business software in Okara & Pakistan. Startup offer: free secure Hostinger hosting with your new website.",
+    "keywords": "NayaDaur Digital, website development Pakistan, website development Okara, web design Okara, web designer Okara, startup offer free hosting, free hosting Hostinger Pakistan, secure website hosting, logo design Pakistan, Google Business Profile Okara, Google Ads Pakistan, social media marketing Pakistan, business software Pakistan, digital marketing Okara, digital agency Okara, digital agency Pakistan, best digital agency in Okara, website banwana Okara, online business Pakistan, small business website Pakistan, Digital Soch Behter Karobar, free internship Okara, graphic designer internship Pakistan, AI application engineer internship",
     "canonical": "/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "extra": [
-      {
-        "tag": "meta",
-        "name": "keywords",
-        "content": "NayaDaur Digital, website development Pakistan, website development Okara, web design Okara, startup offer free hosting, free hosting Hostinger Pakistan, secure website hosting, logo design Pakistan, Google Business Profile Okara, Google Ads Pakistan, social media marketing Pakistan, business software Pakistan, digital marketing Okara, free internship Okara, graphic designer internship Pakistan, AI application engineer internship"
-      },
       {
         "tag": "meta",
         "name": "author",
@@ -983,6 +986,7 @@
   "/portfolio/": {
     "title": "Portfolio: Concept Designs & Samples | NayaDaur Digital",
     "description": "Browse NayaDaur Digital concept samples: brand identities, bilingual logos, packaging, menus, a QR review stand and an udhaar dashboard mockup.",
+    "keywords": "portfolio NayaDaur Digital, web design portfolio Pakistan, concept designs and samples, logo design samples, website design samples, social media design samples, Udhaar ledger system, graphic design portfolio Okara, branding portfolio Pakistan, digital agency portfolio Pakistan, NayaDaur Digital work",
     "canonical": "/portfolio/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -1055,6 +1059,7 @@
   "/pricing/": {
     "title": "Pricing & Packages | NayaDaur Digital",
     "description": "See how NayaDaur Digital pricing works: four starter packages, custom quotes, what is included and excluded, and what affects the cost of your project.",
+    "keywords": "website development price Pakistan, website cost Pakistan, logo design price Pakistan, digital marketing packages Pakistan, Google Ads management pricing, social media marketing packages Pakistan, affordable website Okara, cheap web design Pakistan, branding packages Pakistan, startup packages Pakistan, free hosting offer, NayaDaur Digital pricing",
     "canonical": "/pricing/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -1127,6 +1132,7 @@
   "/privacy-policy/": {
     "title": "Privacy Policy | NayaDaur Digital",
     "description": "Read how NayaDaur Digital handles information on this website, including what is collected, which third-party services are used and how to contact us.",
+    "keywords": "NayaDaur Digital privacy policy, privacy policy, data protection, website privacy Pakistan, contact form privacy, cookies policy, NayaDaur Digital",
     "canonical": "/privacy-policy/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -1199,6 +1205,7 @@
   "/services/business-software/": {
     "title": "Invoice & Credit Ledger Software | NayaDaur Digital",
     "description": "Custom invoicing, credit ledger (udhaar) and small business tools for Pakistani shops, with Urdu-friendly screens, print layouts and a clear scope.",
+    "keywords": "invoice software Pakistan, billing software Pakistan, invoice system Python, local invoice system Pakistan, Udhaar management system, credit ledger software, udhaar khata software, digital khata app Pakistan, shop management software Pakistan, POS software Pakistan, inventory software Pakistan, business software Okara, custom software development Pakistan, desktop invoice app, NayaDaur Digital",
     "canonical": "/services/business-software/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -1344,6 +1351,7 @@
   "/services/google-ads/": {
     "title": "Google Ads Management in Pakistan | NayaDaur Digital",
     "description": "Google Ads management for small businesses in Pakistan: Search and Maps campaigns, call and WhatsApp tracking, clear reports. Ad budget is paid to Google.",
+    "keywords": "Google Ads Pakistan, Google Ads management Pakistan, Google Ads Okara, Google Search ads Pakistan, Google Maps ads, PPC agency Pakistan, pay per click Pakistan, Google Ads expert Pakistan, lead generation Pakistan, local business ads Pakistan, online advertising Pakistan, Google Ads in Urdu, ad campaign management Pakistan, NayaDaur Digital",
     "canonical": "/services/google-ads/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -1489,6 +1497,7 @@
   "/services/google-business-profile/": {
     "title": "Google Business Profile Setup in Pakistan | NayaDaur Digital",
     "description": "Get found on Google Search and Maps. Google Business Profile setup with accurate details, photos and a QR system that helps you earn genuine reviews.",
+    "keywords": "Google Business Profile Pakistan, Google Business Profile setup Okara, Google My Business Pakistan, business on Google Maps Pakistan, Google Maps listing Okara, local SEO Pakistan, local SEO Okara, Google Maps ranking, Google reviews Pakistan, QR code review system, verify business on Google, near me search Pakistan, Google Maps pe business add karein, NayaDaur Digital",
     "canonical": "/services/google-business-profile/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -1634,6 +1643,7 @@
   "/services/graphic-design/": {
     "title": "Graphic Design for Businesses in Pakistan | NayaDaur Digital",
     "description": "Graphic design for Pakistani businesses: social posts, menu cards, banners, packaging labels, flyers and catalogues, delivered print-ready and on brand.",
+    "keywords": "graphic design Pakistan, graphic design Okara, graphic designer Pakistan, social media post design, Canva design Pakistan, banner design Pakistan, menu card design Pakistan, flyer design Pakistan, packaging label design Pakistan, product photography editing, product catalog design, catalogue design Pakistan, brochure design Pakistan, business branding design, NayaDaur Digital",
     "canonical": "/services/graphic-design/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -1779,6 +1789,7 @@
   "/services/": {
     "title": "Digital Services for Pakistani Businesses | NayaDaur Digital",
     "description": "Explore websites, logo and branding, Google Business Profile, Google Ads, social media, business software, graphic design and legal services for Pakistani businesses.",
+    "keywords": "digital services Pakistan, digital services Okara, website development Pakistan, logo design and branding Pakistan, Google Business Profile setup Pakistan, Google Ads management Pakistan, social media marketing Pakistan, business software Pakistan, graphic design services Pakistan, legal services for brands Pakistan, trademark registration Pakistan, digital marketing services Okara, all-in-one digital agency, NayaDaur Digital services",
     "canonical": "/services/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -1851,6 +1862,7 @@
   "/services/logo-design-branding/": {
     "title": "Logo Design & Branding in Okara, Pakistan | NayaDaur Digital",
     "description": "Professional logo design, Urdu and bilingual logos and complete brand kits for Pakistani businesses, with consistent colours, fonts and print-ready files.",
+    "keywords": "logo design Okara, logo design Pakistan, branding Pakistan, brand identity design Pakistan, brand kit Pakistan, logo maker Okara, Urdu logo design, Urdu calligraphy logo, bilingual logo design, business logo Pakistan, professional logo designer Pakistan, brand guidelines Pakistan, packaging label design, visiting card design Pakistan, logo banwana Pakistan, NayaDaur Digital",
     "canonical": "/services/logo-design-branding/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -1996,6 +2008,7 @@
   "/services/social-media-marketing/": {
     "title": "Social Media Marketing & Ads in Pakistan | NayaDaur Digital",
     "description": "Social media and WhatsApp Business setup plus Facebook and Instagram ads management for Pakistani small businesses, with creatives that match your brand.",
+    "keywords": "social media marketing Pakistan, social media marketing Okara, Facebook ads Pakistan, Instagram ads Pakistan, Facebook page setup Pakistan, Instagram marketing Pakistan, social media management Pakistan, social media agency Okara, WhatsApp Business setup Pakistan, WhatsApp marketing Pakistan, content creation Pakistan, digital marketing Okara, Meta ads management, social media posts design, NayaDaur Digital",
     "canonical": "/services/social-media-marketing/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -2141,6 +2154,7 @@
   "/services/website-development/": {
     "title": "Website Development in Okara, Pakistan | NayaDaur Digital",
     "description": "Mobile-friendly business websites, landing pages and online stores for small businesses in Okara and across Pakistan. Clear scope, WhatsApp-first.",
+    "keywords": "website development Okara, website development Pakistan, web design Okara, web developer Okara, business website Pakistan, small business website Pakistan, responsive website design Pakistan, e-commerce website Pakistan, online store Pakistan, landing page design Pakistan, SEO friendly website Pakistan, fast website Pakistan, website with free hosting, WhatsApp website integration, website banwana Pakistan, cheap website development Pakistan, NayaDaur Digital",
     "canonical": "/services/website-development/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -2286,6 +2300,7 @@
   "/terms/": {
     "title": "Terms of Use | NayaDaur Digital",
     "description": "Terms for using the NayaDaur Digital website, with a summary of how projects, quotes, payments and revisions are handled.",
+    "keywords": "NayaDaur Digital terms of use, terms and conditions, website terms, service terms Pakistan, user agreement, NayaDaur Digital",
     "canonical": "/terms/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
@@ -2358,6 +2373,7 @@
   "/services/legal-services/ipo-services/": {
     "title": "IPO Pakistan Services: Trademark, Copyright & More | NayaDaur",
     "description": "Filings and records at the Intellectual Property Organisation of Pakistan, handled by Shine Legal Associates: trademarks, copyright, designs, renewals and more.",
+    "keywords": "IPO Pakistan, Intellectual Property Organization of Pakistan, IPO Pakistan services, trademark filing IPO Pakistan, copyright registration IPO Pakistan, patent and design registration Pakistan, IPO Pakistan online filing, IP registration Pakistan, trademark search Pakistan, brand registration Pakistan, NayaDaur Digital legal services",
     "canonical": "/services/legal-services/ipo-services/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogImage": "/assets/images/og-legal.jpg?v=6",
@@ -2510,6 +2526,7 @@
   "/services/legal-services/trademark-registration/": {
     "title": "Trademark Registration in Pakistan | NayaDaur Digital",
     "description": "Register your brand name, logo or slogan as a trademark in Pakistan. Search, filing and follow-up by Shine Legal Associates, arranged through NayaDaur Digital.",
+    "keywords": "trademark registration Pakistan, trademark registration Okara, register trademark in Pakistan, brand name registration Pakistan, logo trademark Pakistan, trademark search Pakistan, trademark filing Pakistan, trademark renewal Pakistan, trademark cost Pakistan, trademark certificate Pakistan, protect brand name Pakistan, IPO Pakistan trademark, NayaDaur Digital",
     "canonical": "/services/legal-services/trademark-registration/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogImage": "/assets/images/og-legal.jpg?v=6",
@@ -2662,6 +2679,7 @@
   "/services/legal-services/copyright-legal-protection/": {
     "title": "Copyright Legal Protection in Pakistan | NayaDaur Digital",
     "description": "Protect original artwork, designs, content, photographs and software with copyright registration, ownership agreements and takedown support from Shine Legal Associates.",
+    "keywords": "copyright protection Pakistan, copyright registration Pakistan, copyright law Pakistan, protect creative work Pakistan, software copyright Pakistan, logo copyright Pakistan, content copyright Pakistan, copyright infringement Pakistan, copyright notice Pakistan, IPO Pakistan copyright, legal protection for creators, NayaDaur Digital",
     "canonical": "/services/legal-services/copyright-legal-protection/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogImage": "/assets/images/og-legal.jpg?v=6",
@@ -2814,6 +2832,7 @@
   "/services/legal-services/ip-rights-consultancy/": {
     "title": "Intellectual Property Consultancy in Pakistan | NayaDaur Digital",
     "description": "Practical intellectual property advice: what to protect, in what order and how. Strategy, contracts and ownership guidance from Shine Legal Associates.",
+    "keywords": "intellectual property consultancy Pakistan, IP rights consultancy Pakistan, IP strategy for startups, IP audit Pakistan, brand asset protection Pakistan, trademark and copyright advice, IP licensing Pakistan, startup IP protection Pakistan, IP consultant Pakistan, intellectual property lawyer referral Pakistan, NayaDaur Digital",
     "canonical": "/services/legal-services/ip-rights-consultancy/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogImage": "/assets/images/og-legal.jpg?v=6",
@@ -2966,6 +2985,7 @@
   "/services/legal-services/brand-protection-enforcement/": {
     "title": "Brand Protection & Enforcement in Pakistan | NayaDaur Digital",
     "description": "Stop copycats and impersonators. Notices, social media profile takedowns and action against physical copies, by Shine Legal Associates and NayaDaur Digital.",
+    "keywords": "brand protection Pakistan, brand enforcement Pakistan, trademark infringement Pakistan, counterfeit protection Pakistan, fake brand takedown, online brand protection Pakistan, cease and desist Pakistan, protect brand name online, marketplace takedown Pakistan, domain and social handle protection, brand monitoring Pakistan, NayaDaur Digital",
     "canonical": "/services/legal-services/brand-protection-enforcement/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogImage": "/assets/images/og-legal.jpg?v=6",
@@ -3118,6 +3138,7 @@
   "/services/legal-services/business-legal-consultancy/": {
     "title": "Business & Legal Consultancy in Pakistan | NayaDaur Digital",
     "description": "Contracts, agreements, policies and everyday business legal advice for growing businesses, provided by Shine Legal Associates through NayaDaur Digital.",
+    "keywords": "business legal consultancy Pakistan, business legal advice Pakistan, company registration Pakistan, SECP registration Pakistan, startup legal help Pakistan, business contracts Pakistan, legal agreements for freelancers, terms and privacy policy drafting, small business legal Pakistan, legal consultant Okara, NayaDaur Digital",
     "canonical": "/services/legal-services/business-legal-consultancy/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogImage": "/assets/images/og-legal.jpg?v=6",
@@ -3270,6 +3291,7 @@
   "/services/legal-services/litigation-dispute-resolution/": {
     "title": "Litigation & Dispute Resolution in Pakistan | NayaDaur Digital",
     "description": "Representation in intellectual property and business disputes: notices, negotiation, mediation and court proceedings by Shine Legal Associates.",
+    "keywords": "litigation Pakistan, dispute resolution Pakistan, commercial dispute Pakistan, trademark dispute Pakistan, IP litigation Pakistan, legal notice Pakistan, mediation and arbitration Pakistan, business dispute lawyer referral, court support Pakistan, legal partner referral Pakistan, NayaDaur Digital",
     "canonical": "/services/legal-services/litigation-dispute-resolution/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogImage": "/assets/images/og-legal.jpg?v=6",
@@ -3422,6 +3444,7 @@
   "/services/legal-services/": {
     "title": "Legal Services for Brands in Pakistan | NayaDaur Digital",
     "description": "Trademark registration, copyright protection, brand enforcement, IP consultancy and dispute resolution by Shine Legal Associates, arranged through NayaDaur Digital.",
+    "keywords": "legal services Pakistan, brand protection Pakistan, trademark registration Pakistan, intellectual property Pakistan, IPO Pakistan, copyright protection Pakistan, business legal consultancy Pakistan, IP rights consultancy, litigation and dispute resolution Pakistan, brand enforcement Pakistan, register brand name Pakistan, legal partner network Pakistan, NayaDaur Digital legal services",
     "canonical": "/services/legal-services/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogImage": "/assets/images/og-legal.jpg?v=6",
@@ -3597,6 +3620,7 @@
   "/blog/trademark-registration-pakistan-brand-protection/": {
     "title": "Trademark Registration in Pakistan: Why Register Early | NayaDaur",
     "description": "What a trademark covers, how registration works in Pakistan, common mistakes and what to do if someone copies your brand. General information, not legal advice.",
+    "keywords": "trademark registration Pakistan, why register trademark early, brand protection Pakistan, register brand name Pakistan, IPO Pakistan trademark, trademark for small business Pakistan, trademark vs copyright, protect logo Pakistan, brand name theft Pakistan, trademark guide Pakistan, NayaDaur Digital blog",
     "canonical": "/blog/trademark-registration-pakistan-brand-protection/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogType": "article",
@@ -3750,6 +3774,7 @@
   "/services/future-services/": {
     "title": "Future Services 2027: AI, Apps, Chatbots & AR/3D | NayaDaur Digital",
     "description": "Preview the 12 services NayaDaur Digital is preparing for 2027: AI automation, chatbots, Android apps, custom software, AR/3D and more. Register early interest.",
+    "keywords": "future services 2027, AI chatbot development Pakistan, AI automation Pakistan, AI content generation, Android app development Pakistan, mobile app development Pakistan, AR and 3D web experiences, voice assistants, CRM dashboards Pakistan, data analytics Pakistan, UI UX design Pakistan, e-commerce payments Pakistan, cloud security, software development Pakistan, NayaDaur Digital",
     "canonical": "/services/future-services/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogImage": "/assets/images/og-future-services.jpg?v=7",
@@ -3955,6 +3980,7 @@
   "/join-our-team/": {
     "title": "Free 1-Year Internship: Graphic Design, Marketing, AI | NayaDaur Digital",
     "description": "Join NayaDaur Digital: free 1-year internship for Graphic Designers, Digital Marketing and AI Application Engineers. Real projects, salary after year one.",
+    "keywords": "free internship Okara, free 1 year internship Pakistan, graphic design internship Pakistan, digital marketing internship Pakistan, AI internship Pakistan, web development internship Pakistan, internship with certificate Pakistan, remote internship Pakistan, jobs in Okara, NayaDaur Digital careers, join NayaDaur Digital, graphic designer internship Pakistan, AI application engineer internship",
     "canonical": "/join-our-team/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "ogImage": "/assets/images/og-join-team.jpg?v=7",
@@ -4086,18 +4112,12 @@
           ]
         }
       ]
-    },
-    "extra": [
-      {
-        "tag": "meta",
-        "name": "keywords",
-        "content": "free internship Okara, free internship Pakistan, graphic designer internship Pakistan, digital marketing internship Pakistan, AI application engineer internship, AI engineer internship Pakistan, internship with salary after one year, NayaDaur Digital careers, join our team"
-      }
-    ]
+    }
   },
   "/services/international-expansion/": {
     "title": "International Expansion & Operations in Pakistan | NayaDaur Digital",
     "description": "NayaDaur Digital helps international companies establish and manage a business presence in Pakistan: setup coordination, offices, recruitment, teams and operations under a formal contract.",
+    "keywords": "international expansion Pakistan, expand business to Pakistan, foreign company in Pakistan, market entry Pakistan, Pakistan operations support, offshore team Pakistan, outsourcing Pakistan, Pakistan office setup, global business expansion, international business support Okara, foreign brands Pakistan market, NayaDaur Digital",
     "canonical": "/services/international-expansion/",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1",
     "jsonLd": {
